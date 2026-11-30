@@ -61,10 +61,12 @@
       "almacenamiento": "512 GB SSD",
       "pantalla": "15\" FHD IPS Antireflejo",
       "estado": "Excelente",
-      "precio": 1150000,
-      "precioAnterior": null,
+      "precio": 1100000,
+      "precioAnterior": 1400000,
       "garantia": "30 Días",
-      "badges": [],
+      "badges": [
+        "oferta"
+      ],
       "color": "#f07020",
       "detalles": "🪽Chasis de Aluminio\n📦 En caja original\n🫆Lector de Huella Digital\n🔋 Carga Rápida con cargador original",
       "imagenes": [
