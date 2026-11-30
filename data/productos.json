@@ -186,6 +186,34 @@
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-lite-1796076699485-5.jpg",
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-lite-1796076702439-6.jpg"
       ]
+    },
+    {
+      "id": 27,
+      "categoria": "notebook",
+      "modelo": "ThinkPat T14 Gen 4",
+      "marca": "Lenovo",
+      "procesador": "Intel Core i5 1345u",
+      "ram": "16 GB DDR5",
+      "almacenamiento": "256 GB SSD",
+      "pantalla": "14\" FHD IPS Antireflejo",
+      "estado": "Muy bueno",
+      "precio": 1030000,
+      "precioAnterior": 1330000,
+      "garantia": "30 Días",
+      "badges": [
+        "recomendada",
+        "oferta"
+      ],
+      "color": "#f07020",
+      "detalles": "🦾 Estructura de Magnesio + CFRP\n⌨️ Teclado Retroiluminado\n📖 Apertura 180°\n🔌 Cargador Original de Carga rápida\n🦾 Resistencia de grado Militar\n 🔊 Dolby Audio\n🔓 Garantía oficial LENOVO (8 meses)",
+      "imagenes": [
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpat-t14-gen-4-1796077224610-0.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpat-t14-gen-4-1796077228125-1.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpat-t14-gen-4-1796077231265-2.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpat-t14-gen-4-1796077234545-3.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpat-t14-gen-4-1796077238620-4.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpat-t14-gen-4-1796077242753-5.jpg"
+      ]
     }
   ]
 }
