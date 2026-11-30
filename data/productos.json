@@ -158,6 +158,34 @@
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/asus-zenbook-14-1793845020647-3.jpg",
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/asus-zenbook-14-1793845024021-4.jpg"
       ]
+    },
+    {
+      "id": 26,
+      "categoria": "notebook",
+      "modelo": "Aspire Lite",
+      "marca": "Acer",
+      "procesador": "Intel Core i7 1255u",
+      "ram": "16 GB DDR4",
+      "almacenamiento": "512 GB SSD",
+      "pantalla": "15.6\" FHD",
+      "estado": "Excelente",
+      "precio": 1050000,
+      "precioAnterior": null,
+      "garantia": "30 Días",
+      "badges": [
+        "recomendada"
+      ],
+      "color": "#f07020",
+      "detalles": "🪽Tapa de Aluminio\n⌨️Teclado retroiluminado\n📦En caja con sus manuales\n🔌Cargador Original",
+      "imagenes": [
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-lite-1796076681931-0.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-lite-1796076686232-1.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-lite-1796076689369-2.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-lite-1796076692257-3.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-lite-1796076696075-4.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-lite-1796076699485-5.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-lite-1796076702439-6.jpg"
+      ]
     }
   ]
 }
