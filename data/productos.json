@@ -242,6 +242,30 @@
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1796595187753-3.jpg",
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1796595191757-4.jpg"
       ]
+    },
+    {
+      "id": 29,
+      "categoria": "notebook",
+      "modelo": "ASPIRE Go 15",
+      "marca": "Acer",
+      "procesador": "Intel Core i3 N305",
+      "ram": "8 GB DDR5",
+      "almacenamiento": "512 GB SSD",
+      "pantalla": "15\" FullHD",
+      "estado": "Muy bueno",
+      "precio": 520000,
+      "precioAnterior": null,
+      "garantia": "30 Días",
+      "badges": [],
+      "color": "#f07020",
+      "detalles": "",
+      "imagenes": [
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-go-15-1796595497654-0.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-go-15-1796595505182-1.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-go-15-1796595509567-2.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-go-15-1796595513159-3.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-go-15-1796595517231-4.jpg"
+      ]
     }
   ]
 }
