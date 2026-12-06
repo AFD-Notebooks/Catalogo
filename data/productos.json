@@ -216,6 +216,32 @@
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpat-t14-gen-4-1796077238620-4.jpg",
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpat-t14-gen-4-1796077242753-5.jpg"
       ]
+    },
+    {
+      "id": 28,
+      "categoria": "notebook",
+      "modelo": "Latitude 3420",
+      "marca": "Dell",
+      "procesador": "Intel Core i7 1165G7",
+      "ram": "16 GB DDR4",
+      "almacenamiento": "512 GB SSD",
+      "pantalla": "14\" FHD IPS Antireflejo",
+      "estado": "Muy bueno",
+      "precio": 820000,
+      "precioAnterior": 999999,
+      "garantia": "30 Días",
+      "badges": [
+        "oferta"
+      ],
+      "color": "#f07020",
+      "detalles": "",
+      "imagenes": [
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1796595175622-0.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1796595181254-1.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1796595184493-2.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1796595187753-3.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1796595191757-4.jpg"
+      ]
     }
   ]
 }
