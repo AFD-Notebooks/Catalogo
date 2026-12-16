@@ -22,36 +22,6 @@
   },
   "productos": [
     {
-      "id": 21,
-      "categoria": "notebook",
-      "modelo": "VivoBook Go 15",
-      "marca": "ASUS",
-      "procesador": "AMD Ryzen 5 5600H",
-      "ram": "8 GB DDR4",
-      "almacenamiento": "512 GB SSD",
-      "pantalla": "15.6\" FHD",
-      "estado": "Muy bueno",
-      "precio": 640000,
-      "precioAnterior": 740000,
-      "garantia": "30 Días",
-      "badges": [
-        "recomendada",
-        "oferta"
-      ],
-      "color": "#f07020",
-      "detalles": "⌨️ Teclado Retroiluminado\n📖 Apertura 180°\n🦾 Procesador de Alto rendimiento",
-      "imagenes": [
-        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/asus-vivobook-go-15-1791810274223-0.jpg",
-        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/asus-vivobook-go-15-1791810277882-1.jpg",
-        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/asus-vivobook-go-15-1791810281437-2.jpg",
-        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/asus-vivobook-go-15-1791810285480-3.jpg",
-        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/asus-vivobook-go-15-1791810289900-4.jpg",
-        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/asus-vivobook-go-15-1791810293644-5.jpg",
-        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/asus-vivobook-go-15-1791810297929-6.jpg",
-        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/asus-vivobook-go-15-1791810301800-7.jpg"
-      ]
-    },
-    {
       "id": 22,
       "categoria": "notebook",
       "modelo": "Galaxy Book 3",
