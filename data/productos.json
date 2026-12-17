@@ -154,6 +154,32 @@
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-go-15-1796595513159-3.jpg",
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/acer-aspire-go-15-1796595517231-4.jpg"
       ]
+    },
+    {
+      "id": 30,
+      "categoria": "notebook",
+      "modelo": "Latitude 3420",
+      "marca": "Dell",
+      "procesador": "Intel Core i7 1165G7",
+      "ram": "16 GB DDR4",
+      "almacenamiento": "512 GB SSD",
+      "pantalla": "14\" FHD IPS",
+      "estado": "Muy bueno",
+      "precio": 830000,
+      "precioAnterior": 1030000,
+      "garantia": "30 Días",
+      "badges": [
+        "oferta"
+      ],
+      "color": "#f07020",
+      "detalles": "",
+      "imagenes": [
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1797549016852-0.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1797549020041-1.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1797549023152-2.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1797549026415-3.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1797549029918-4.jpg"
+      ]
     }
   ]
 }
