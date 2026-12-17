@@ -180,6 +180,28 @@
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1797549026415-3.jpg",
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/dell-latitude-3420-1797549029918-4.jpg"
       ]
+    },
+    {
+      "id": 31,
+      "categoria": "notebook",
+      "modelo": "ThinkPad E14 Gen 2",
+      "marca": "Lenovo",
+      "procesador": "Intel Core i5 1135G7",
+      "ram": "16 GB DDR4",
+      "almacenamiento": "256 GB SSD",
+      "pantalla": "14\" FHD IPS",
+      "estado": "Muy bueno",
+      "precio": 730000,
+      "precioAnterior": null,
+      "garantia": "30 Días",
+      "badges": [],
+      "color": "#f07020",
+      "detalles": "💼 Gama Empresarial\n🦾 Tapa de Aluminio\n🔊Audio de Harman & Kardon\n🔋 Carga rápida\n🔌 Cargador USB - C verificado (No original)\n📖 Apertura 180°",
+      "imagenes": [
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpad-e14-gen-2-1797549508804-0.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpad-e14-gen-2-1797549511576-1.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpad-e14-gen-2-1797549514662-2.jpg"
+      ]
     }
   ]
 }
