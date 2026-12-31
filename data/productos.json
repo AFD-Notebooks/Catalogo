@@ -152,6 +152,34 @@
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-envy-1798733653714-7.jpg",
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-envy-1798733657338-8.jpg"
       ]
+    },
+    {
+      "id": 33,
+      "categoria": "notebook",
+      "modelo": "ELITEBOOK",
+      "marca": "Hp",
+      "procesador": "AMD Ryzen 5 Pro 5650u",
+      "ram": "24 GB RAM DDR4",
+      "almacenamiento": "1TB SSD",
+      "pantalla": "14,6\" FHD Antireflex",
+      "estado": "Excelente",
+      "precio": 1080000,
+      "precioAnterior": 1280000,
+      "garantia": "30 Días",
+      "badges": [
+        "recomendada",
+        "oferta"
+      ],
+      "color": "#f07020",
+      "detalles": "",
+      "imagenes": [
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-elitebook-1798734008474-0.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-elitebook-1798734011878-1.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-elitebook-1798734016252-2.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-elitebook-1798734021671-3.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-elitebook-1798734026817-4.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-elitebook-1798734030638-5.jpg"
+      ]
     }
   ]
 }
