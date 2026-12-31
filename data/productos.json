@@ -122,6 +122,36 @@
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpad-e14-gen-2-1797549864318-2.jpg",
         "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/lenovo-thinkpad-e14-gen-2-1797549866240-3.jpg"
       ]
+    },
+    {
+      "id": 32,
+      "categoria": "notebook",
+      "modelo": "ENVY",
+      "marca": "Hp",
+      "procesador": "Core 7 150U",
+      "ram": "16 GB DDR4",
+      "almacenamiento": "512 GB SSD",
+      "pantalla": "14\" FHD TÁCTIL",
+      "estado": "Excelente",
+      "precio": 1300000,
+      "precioAnterior": 1600000,
+      "garantia": "30 Días",
+      "badges": [
+        "oferta"
+      ],
+      "color": "#f07020",
+      "detalles": "",
+      "imagenes": [
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-envy-1798733621519-0.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-envy-1798733625657-1.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-envy-1798733630280-2.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-envy-1798733633105-3.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-envy-1798733638633-4.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-envy-1798733643425-5.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-envy-1798733647628-6.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-envy-1798733653714-7.jpg",
+        "https://raw.githubusercontent.com/AFD-Notebooks/Catalogo/main/images/hp-envy-1798733657338-8.jpg"
+      ]
     }
   ]
 }
